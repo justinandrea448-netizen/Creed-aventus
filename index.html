@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aventus Essence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="noise"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar">
+      <a class="brand" href="#top">
+        <span class="brand-mark">AE</span>
+        <span class="brand-copy">
+          <strong>Aventus Essence</strong>
+          <small>Creed Aventus</small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" type="button" aria-label="Open navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#notes">Notes</a>
+        <a href="#performance">Performance</a>
+        <a href="#gallery">Gallery</a>
+        <a class="nav-cta" href="#experience">Discover the Scent</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="experience">
+      <div class="hero-copy" data-reveal>
+        <p class="eyebrow">Modern icon. Tailored presence.</p>
+        <h1>Aventus Essence</h1>
+        <p class="hero-tagline">
+          A polished tribute to Creed Aventus, where bright fruit, smoky woods, and immaculate confidence
+          meet in a composition that feels powerful without excess.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-gold" href="#about">Explore the Profile</a>
+          <a class="button button-ghost" href="#gallery">View Gallery</a>
+        </div>
+
+        <div class="hero-stats">
+          <article>
+            <span>Signature</span>
+            <strong>Confident</strong>
+          </article>
+          <article>
+            <span>Character</span>
+            <strong>Smoky Fresh</strong>
+          </article>
+          <article>
+            <span>Finish</span>
+            <strong>Refined Wood</strong>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual" data-reveal>
+        <div class="hero-orbit hero-orbit-one"></div>
+        <div class="hero-orbit hero-orbit-two"></div>
+
+        <div class="bottle-stage" id="bottleStage">
+          <div class="bottle-card">
+            <svg class="bottle-art" viewBox="0 0 460 700" role="img" aria-label="A stylized Aventus bottle illustration">
+              <defs>
+                <linearGradient id="glassFade" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#ffffff" stop-opacity="0.95"></stop>
+                  <stop offset="45%" stop-color="#d7dbde" stop-opacity="0.78"></stop>
+                  <stop offset="100%" stop-color="#8a9096" stop-opacity="0.54"></stop>
+                </linearGradient>
+                <linearGradient id="capShade" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#2d3138"></stop>
+                  <stop offset="60%" stop-color="#07090d"></stop>
+                  <stop offset="100%" stop-color="#1b1f24"></stop>
+                </linearGradient>
+                <linearGradient id="baseBand" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#0a0c10"></stop>
+                  <stop offset="50%" stop-color="#14181d"></stop>
+                  <stop offset="100%" stop-color="#080a0d"></stop>
+                </linearGradient>
+                <linearGradient id="plateGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#f6e6b8"></stop>
+                  <stop offset="100%" stop-color="#b49a5e"></stop>
+                </linearGradient>
+                <filter id="softShadow" x="-30%" y="-30%" width="160%" height="180%">
+                  <feDropShadow dx="0" dy="26" stdDeviation="20" flood-color="#000000" flood-opacity="0.42"></feDropShadow>
+                </filter>
+              </defs>
+
+              <g filter="url(#softShadow)">
+                <path d="M168 44 C 186 20, 272 20, 292 44 L 312 136 C 358 164, 382 208, 382 268 L 382 616 C 382 654, 356 676, 320 676 L 140 676 C 104 676, 78 654, 78 616 L 78 268 C 78 208, 102 164, 148 136 Z" fill="url(#glassFade)"></path>
+                <path d="M152 40 C 170 12, 292 12, 308 40 L 294 160 L 166 160 Z" fill="url(#capShade)"></path>
+                <path d="M110 404 C 110 376, 128 360, 156 360 L 304 360 C 332 360, 350 376, 350 404 L 350 598 C 350 622, 336 638, 312 638 L 148 638 C 124 638, 110 622, 110 598 Z" fill="url(#baseBand)"></path>
+                <path d="M120 620 C 120 612, 126 606, 134 606 L 326 606 C 334 606, 340 612, 340 620 L 340 628 C 340 636, 334 642, 326 642 L 134 642 C 126 642, 120 636, 120 628 Z" fill="#090b0f" opacity="0.92"></path>
+                <rect x="130" y="452" width="200" height="92" rx="3" fill="#f2f3f4"></rect>
+                <text x="230" y="300" text-anchor="middle" fill="#06080b" font-size="54" font-family="Manrope, Arial, sans-serif" letter-spacing="5">CREED</text>
+                <path d="M160 330 L 230 366 L 300 330" fill="none" stroke="#06080b" stroke-width="8" stroke-linecap="round"></path>
+                <path d="M156 350 L 304 350" stroke="#13161a" stroke-width="2" opacity="0.3"></path>
+                <text x="230" y="508" text-anchor="middle" fill="#111418" font-size="20" font-family="Cormorant Garamond, Georgia, serif" letter-spacing="3">AVENTUS</text>
+                <ellipse cx="230" cy="668" rx="144" ry="16" fill="#0a0c10" opacity="0.35"></ellipse>
+              </g>
+            </svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">About the Fragrance</p>
+        <h2>The fragrance of ambition, tailored with restraint.</h2>
+      </div>
+
+      <div class="about-grid">
+        <article class="about-panel" data-reveal>
+          <p>
+            Creed Aventus is revered for its unmistakable balance of fresh brightness, commanding woods,
+            and a subtle smoky signature that gives the scent both charisma and polish.
+          </p>
+          <p>
+            It opens with a vivid fruit accord, settles into an elegant heart, and finishes with a dry-down
+            that feels confident, masculine, and quietly luxurious rather than loud.
+          </p>
+        </article>
+
+        <div class="detail-stack">
+          <article class="detail-card" data-reveal>
+            <span class="detail-index">01</span>
+            <h3>Presence</h3>
+            <p>Sharp and self-assured with a smooth, upscale finish.</p>
+          </article>
+          <article class="detail-card" data-reveal>
+            <span class="detail-index">02</span>
+            <h3>Identity</h3>
+            <p>Fresh fruit and woods shaped into something unmistakably iconic.</p>
+          </article>
+          <article class="detail-card" data-reveal>
+            <span class="detail-index">03</span>
+            <h3>Appeal</h3>
+            <p>Versatile enough for day wear, refined enough for evening presence.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="notes section" id="notes">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Fragrance Notes</p>
+        <h2>A layered composition with lift, structure, and depth.</h2>
+      </div>
+
+      <div class="notes-grid">
+        <article class="note-card" data-reveal>
+          <span class="note-label">Top Notes</span>
+          <h3>Pineapple, Bergamot, Blackcurrant, Apple</h3>
+          <p>
+            The opening feels sparkling and crisp, led by juicy pineapple and lifted by a bright citrus edge.
+          </p>
+        </article>
+        <article class="note-card" data-reveal>
+          <span class="note-label">Middle Notes</span>
+          <h3>Birch, Jasmine, Patchouli, Rose</h3>
+          <p>
+            The heart introduces a smoky, slightly floral structure that gives Aventus its signature tension.
+          </p>
+        </article>
+        <article class="note-card" data-reveal>
+          <span class="note-label">Base Notes</span>
+          <h3>Musk, Oakmoss, Ambergris, Vanilla</h3>
+          <p>
+            The dry-down is smooth, woody, and quietly sensual with a polished, long-wearing finish.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="performance section" id="performance">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Performance</p>
+        <h2>Built for presence without sacrificing elegance.</h2>
+      </div>
+
+      <div class="performance-grid">
+        <article class="performance-card" data-reveal>
+          <span>Longevity</span>
+          <strong>8 to 10 Hours</strong>
+          <p>Consistent wear with a refined trail that stays composed through the day.</p>
+        </article>
+        <article class="performance-card" data-reveal>
+          <span>Projection</span>
+          <strong>Moderate to Strong</strong>
+          <p>Noticeable in the opening, then settling into a smooth, premium aura.</p>
+        </article>
+        <article class="performance-card" data-reveal>
+          <span>Best Seasons</span>
+          <strong>Spring, Summer, Fall</strong>
+          <p>Bright enough for warmth, textured enough for crisp transitional weather.</p>
+        </article>
+        <article class="performance-card" data-reveal>
+          <span>Occasions</span>
+          <strong>Office, Evenings, Events</strong>
+          <p>Cleanly dressed, easy to wear, and elevated enough for sharper settings.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="section-heading" data-reveal>
+        <p class="eyebrow">Gallery</p>
+        <h2>An atmosphere of polished woods, silver light, and quiet power.</h2>
+      </div>
+
+      <div class="gallery-grid">
+        <article class="gallery-card gallery-card-tall" data-reveal>
+          <div class="gallery-image gallery-image-silver"></div>
+          <div class="gallery-copy">
+            <span>Signature Bottle</span>
+            <h3>Clean silhouette, sculpted in black and crystal.</h3>
+          </div>
+        </article>
+        <article class="gallery-card" data-reveal>
+          <div class="gallery-image gallery-image-citrus"></div>
+          <div class="gallery-copy">
+            <span>Opening</span>
+            <h3>Bright fruit cut with a cool metallic clarity.</h3>
+          </div>
+        </article>
+        <article class="gallery-card" data-reveal>
+          <div class="gallery-image gallery-image-wood"></div>
+          <div class="gallery-copy">
+            <span>Dry Down</span>
+            <h3>Dark woods, smoke, and a tailored softness.</h3>
+          </div>
+        </article>
+        <article class="gallery-card gallery-card-wide" data-reveal>
+          <div class="gallery-image gallery-image-evening"></div>
+          <div class="gallery-copy">
+            <span>Presence</span>
+            <h3>Aventus feels most natural in crisp shirts, dim lounges, and sharp evenings.</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <div>
+        <strong>Aventus Essence</strong>
+        <p>A minimal fragrance experience inspired by Creed Aventus.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="#top">Home</a>
+        <a href="#about">About</a>
+        <a href="#notes">Notes</a>
+        <a href="#gallery">Gallery</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
